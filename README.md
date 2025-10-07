@@ -2,6 +2,8 @@
 
 An MCP (Model Context Protocol) server that provides tools for interacting with an airline reservation system through Claude/Cline.
 
+PLEASE NOTE- YOU MUST INSTALL https://github.com/srinipusuluri/airline_reservation_system
+
 ## Features
 
 This MCP server exposes 5 tools for managing airline reservations:
